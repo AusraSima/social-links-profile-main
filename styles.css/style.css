@@ -24,11 +24,10 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    min-width: 320px;
     max-width: 375px;
     margin: 5vh auto;
     border-radius: 25px;
-    
+
     header {
         display: flex;
         flex-direction: column;
@@ -84,40 +83,37 @@ body {
             button {
                 width: 70%;
                 border-radius: 10px;
-                
-                a {
-                    background-color: var(--grey900);
-                    color: white;
-                    padding: 1rem 2rem;
-                    text-align: center;
-                    text-decoration: none;
-                    display: inline-block;
+                background-color: var(--grey900);
+                color: white;
+                padding: 1rem 2rem;
+                text-align: center;
+                text-decoration: none;
+                display: inline-block;
 
-                    &:hover {
-                        background-color: var(--grey700);
-                    }
+                &:hover {
+                    background-color: var(--grey700);
                 }
             }
         }
     }
+}
 
-    footer {
-        width: 100%;
+footer {
+    width: 100%;
 
-        .attribution {
-            font-size: 11px;
-            text-align: center;
+    .attribution {
+        font-size: 11px;
+        text-align: center;
 
-            p {
-                font-size: 14px;
-                color: var(--grey700);
+        p {
+            font-size: 14px;
+            color: var(--grey700);
+            background-color: var(--grey800);
+
+            a {
+                color: hsl(228, 45%, 44%);
+                text-decoration: none;
                 background-color: var(--grey800);
-
-                a {
-                    color: hsl(228, 45%, 44%);
-                    text-decoration: none;
-                    background-color: var(--grey800);
-                }
             }
         }
     }
